@@ -1,0 +1,12 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { useState } from 'react';
+import classNames from 'classnames';
+import Button from '@components/common/Button';
+import InfoCard from '@components/common/InfoCard';
+const NotificationsPage = () => {
+    const [importantEmails, setImportantEmails] = useState(true);
+    return (_jsxs("div", { className: "mx-auto flex w-full max-w-[72rem] flex-col gap-6", children: [_jsxs("header", { className: "flex flex-col gap-2", children: [_jsx("nav", { "aria-label": "Breadcrumb", className: "text-xs font-semibold text-neutral-400", children: "Conta > Notificacoes" }), _jsxs("div", { children: [_jsx("h1", { className: "text-2xl font-semibold text-neutral-900", children: "Notificacoes" }), _jsx("p", { className: "text-sm text-neutral-500", children: "Escolha como deseja receber avisos importantes." })] })] }), _jsx(InfoCard, { title: "Alertas essenciais", description: "Controla e-mails relacionados a seguranca, faturamento e comunicados criticos.", action: _jsx(Button, { variant: "secondary", fullWidth: true, className: "sm:w-auto", children: "Configurar detalhadamente" }), bodyClassName: "grid gap-4 text-sm text-neutral-600 md:grid-cols-12", children: _jsx("div", { className: "md:col-span-12 flex flex-col gap-3 rounded-2xl border border-neutral-200 bg-neutral-50 p-4", children: _jsxs("div", { className: "flex items-center justify-between gap-4", children: [_jsxs("div", { children: [_jsx("p", { className: "text-sm font-semibold text-neutral-900", children: "Receber e-mails importantes" }), _jsx("p", { className: "text-xs text-neutral-500", children: "Inclui confirmacoes de login, alertas de seguranca e faturas." })] }), _jsx("button", { type: "button", role: "switch", "aria-checked": importantEmails, onClick: () => setImportantEmails((prev) => !prev), className: classNames('relative inline-flex h-6 w-11 items-center rounded-full border transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-300', importantEmails
+                                    ? 'border-primary-600 bg-primary-600'
+                                    : 'border-neutral-300 bg-neutral-200'), children: _jsx("span", { className: classNames('inline-block h-5 w-5 rounded-full bg-white transition-transform', importantEmails ? 'translate-x-[19px]' : 'translate-x-[2px]') }) })] }) }) })] }));
+};
+export default NotificationsPage;
